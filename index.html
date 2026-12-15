@@ -35,7 +35,7 @@
                 <a href="https://www.linkedin.com/in/ayrton-senna-cabani-bastos-520375231/details/experience/">
                     Experiências Profissionais
                 </a>
-                <a href="https://github.com/Ayrton222?tab=repositories">
+                <a href="#projetos">
                     Portfólio
                 </a>
                 <a href="#contato">
@@ -57,7 +57,7 @@
                     <p class="role">Desenvolvedor de Sistemas</p>
                     <p class="description-about-me">Desenvolvo sistemas e soluções web. Uno programação, design e tecnologia para criar projetos eficientes e de alto impacto.</p>
                     <div class="buttons-actions">
-                        <a class="btn primary" href="#">
+                        <a class="btn primary" href="#projetos">
                             <svg aria-hidden="true">
                                 <use href="#code"/>
                             </svg> 
@@ -114,17 +114,78 @@
                 </ul>
             </div>
         </section>
+        <section class="projects" id="projetos" aria-labelledby="titulo-projetos">
+            <h2 id="titulo-projetos">
+                <svg aria-hidden="true"><use href="#code"/></svg>
+                Projetos em Destaque
+            </h2>
+            <div class="project-list">
+                <article class="project-card">
+                    <img src="imagens/sennas_evolution_automotive.png" width="1672" height="941"
+                         alt="Tela do sistema Automotive em um notebook">
+                    <div class="project-content">
+                        <h3>Sennas Evolution Automotive</h3>
+                        <p>Gestão de oficinas mecânicas, do agendamento ao recebimento, com orçamentos e ordens de serviço.</p>
+                        <button type="button" class="btn primary" aria-haspopup="dialog" aria-label="Ver Projeto Sennas Evolution Automotive">
+                            Ver Projeto
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+                        </button>
+                    </div>
+                    <p hidden>O Automotive reúne os cadastros de clientes e veículos, a agenda da oficina e o controle financeiro. A equipe pode acompanhar cada serviço desde o orçamento até o recebimento.</p>
+                </article>
+
+                <article class="project-card">
+                    <img src="imagens/sennas_evolution_flow_2.png" width="1672" height="941"
+                         alt="Tela do sistema Flow em um notebook">
+                    <div class="project-content">
+                        <h3>Sennas Evolution Flow</h3>
+                        <p>Agenda inteligente que reúne compromissos, tarefas e controle financeiro para organizar a rotina.</p>
+                        <button type="button" class="btn primary" aria-haspopup="dialog" aria-label="Ver Projeto Sennas Evolution Flow">
+                            Ver Projeto
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+                        </button>
+                    </div>
+                    <p hidden>O Flow permite consultar compromissos, acompanhar tarefas e organizar as finanças no mesmo lugar. A agenda reúne as atividades do dia para facilitar o planejamento.</p>
+                </article>
+
+                <article class="project-card">
+                    <img src="imagens/sennas_evolution_academy_2.png" width="1672" height="941"
+                         alt="Tela do sistema Academy em um notebook">
+                    <div class="project-content">
+                        <h3>Sennas Evolution Academy</h3>
+                        <p>Gestão de cursos profissionalizantes com cadastro de alunos, matrículas e acompanhamento de turmas.</p>
+                        <button type="button" class="btn primary" aria-haspopup="dialog" aria-label="Ver Projeto Sennas Evolution Academy">
+                            Ver Projeto
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+                        </button>
+                    </div>
+                    <p hidden>O Academy centraliza a rotina de cursos profissionalizantes, da matrícula ao acompanhamento das aulas. A equipe pode organizar turmas, consultar alunos e registrar a frequência.</p>
+                </article>
+            </div>
+
+            <dialog class="project-preview" aria-labelledby="preview-title">
+                <form method="dialog">
+                    <h3 id="preview-title"></h3>
+                    <button aria-label="Fechar prévia" autofocus>×</button>
+                </form>
+                <img alt="">
+                <p></p>
+            </dialog>
+        </section>
     </main>
 
-    <section>
-        <div>
-            <h2>  
-                <svg aria-hidden="true">
-                    <use href="#code"/>
-                </svg>  
-                Projetos em
-            </h2>
-        </div>
-    </section>
+    <script>
+        const preview = document.querySelector('.project-preview');
+        for (const card of document.querySelectorAll('.project-card')) {
+            card.querySelector('button').addEventListener('click', () => {
+                const image = card.querySelector('img');
+                preview.querySelector('img').src = image.src;
+                preview.querySelector('img').alt = image.alt;
+                preview.querySelector('h3').textContent = card.querySelector('h3').textContent;
+                preview.querySelector('p').textContent = card.querySelector('[hidden]').textContent;
+                preview.showModal();
+            });
+        }
+    </script>
 </body>
 </html>
