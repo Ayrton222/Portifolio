@@ -273,11 +273,27 @@ h1 {
     color: #081731;
 }
 
+.projects-intro {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: .75rem;
+    margin-bottom: 1rem;
+}
+
+.projects-intro a {
+    display: inline-flex;
+    align-items: center;
+    gap: .4em;
+    color: #004acc;
+    font-weight: bold;
+}
+
 .projects h2 {
     display: flex;
     align-items: center;
     gap: .5em;
-    margin-bottom: .55em;
     font-size: clamp(1.25rem, 2.2vw, 2.15rem);
     letter-spacing: -.03em;
 }
