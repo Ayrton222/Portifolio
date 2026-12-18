@@ -161,12 +161,11 @@
                     <div class="project-content">
                         <h3>Sennas Evolution Academy</h3>
                         <p>Gestão de cursos profissionalizantes com cadastro de alunos, matrículas e acompanhamento de turmas.</p>
-                        <button type="button" class="btn primary" aria-haspopup="dialog" aria-label="Ver Projeto Sennas Evolution Academy">
+                        <a class="btn primary" href="academy.html" aria-label="Ver Projeto Sennas Evolution Academy">
                             Ver Projeto
                             <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
-                        </button>
+                        </a>
                     </div>
-                    <p hidden>O Academy centraliza a rotina de cursos profissionalizantes, da matrícula ao acompanhamento das aulas. A equipe pode organizar turmas, consultar alunos e registrar a frequência.</p>
                 </article>
             </div>
 
@@ -183,8 +182,9 @@
 
     <script>
         const preview = document.querySelector('.project-preview');
-        for (const card of document.querySelectorAll('.project-card')) {
-            card.querySelector('button').addEventListener('click', () => {
+        for (const button of document.querySelectorAll('.project-card button')) {
+            button.addEventListener('click', () => {
+                const card = button.closest('.project-card');
                 const image = card.querySelector('img');
                 preview.querySelector('img').src = image.src;
                 preview.querySelector('img').alt = image.alt;

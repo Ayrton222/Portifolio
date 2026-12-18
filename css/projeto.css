@@ -1,0 +1,228 @@
+﻿body {
+    color: #081731;
+}
+
+header, .project-hero {
+    color: white;
+}
+
+.project-wrap {
+    width: min(92%, 1380px);
+    margin-inline: auto;
+}
+
+.project-hero {
+    background: linear-gradient(105deg, #041022ed, #03132855),
+        #061329 url("../imagens/section-about-me2.png") center / cover;
+}
+
+.project-hero .project-wrap, .example {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    align-items: center;
+    gap: 5%;
+}
+
+.project-hero .project-wrap {
+    padding-block: clamp(2rem, 4vw, 4rem);
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .5em;
+    color: #b9ddff;
+    margin-bottom: 1.6rem;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.project-hero h1 {
+    margin: 0 0 .35em;
+    font-size: clamp(2.3rem, 4.25vw, 4rem);
+    line-height: 1.02;
+}
+
+.project-hero h1 span {
+    display: block;
+    color: var(--accent);
+}
+
+.project-wrap p {
+    line-height: 1.55;
+}
+
+.project-hero p {
+    color: #e0edff;
+    max-width: 52ch;
+    font-size: clamp(1rem, 1.25vw, 1.2rem);
+}
+
+.project-hero .btn {
+    margin-top: 1.5rem;
+    width: fit-content;
+    background: linear-gradient(130deg, #006de6, #004acc);
+}
+
+.demo {
+    overflow: hidden;
+    border: 1px solid #3e92be;
+    border-radius: 18px;
+    box-shadow: 0 14px 48px #0006, 0 0 30px #009fff24;
+    background: #020914;
+}
+
+.demo :is(img, video):not([hidden]) {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+}
+
+.video-controls:not([hidden]) {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    padding: 0 .4rem;
+    font-size: .85rem;
+    color: white;
+    background: #07182f;
+}
+
+.video-controls button {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+.video-controls button:hover {
+    color: var(--accent);
+}
+
+.video-controls input {
+    flex: 1;
+    min-width: 0;
+    height: 36px;
+    accent-color: var(--accent);
+    cursor: pointer;
+}
+
+.video-controls span {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.demo video { cursor: pointer; }
+.demo:fullscreen { border: none; border-radius: 0; }
+.demo:fullscreen video:not([hidden]) { height: calc(100% - 44px); }
+
+.workflow {
+    padding-block: clamp(2rem, 3vw, 3.5rem);
+}
+
+.project-wrap h2 {
+    font-size: clamp(1.55rem, 2.4vw, 2.2rem);
+    letter-spacing: -.03em;
+    line-height: 1.15;
+}
+
+.workflow ol {
+    margin-top: 1.5rem;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.workflow li {
+    background: white;
+    padding: clamp(1rem, 1.6vw, 1.6rem);
+    border: 1px solid #d8e7fb;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px #103e8210;
+}
+
+.workflow svg {
+    width: 46px;
+    height: 46px;
+    padding: 10px;
+    background: #e7f3ff;
+    color: #0065da;
+    border-radius: 14px;
+}
+
+.workflow h3 {
+    margin: .8rem 0 .5rem;
+    font-size: 1.22rem;
+}
+
+.workflow p {
+    color: #394d68;
+}
+
+.example {
+    background: linear-gradient(110deg, #07162c, #0a3468);
+    color: white;
+    border-radius: 22px;
+    padding: clamp(1.3rem, 4vw, 4rem);
+    grid-template-columns: 1.3fr 1fr;
+    margin-bottom: 3rem;
+}
+
+.example h2 {
+    margin-block: .45em;
+}
+
+.example .intro {
+    color: #57d9ff;
+    font-size: .85rem;
+}
+
+.hours {
+    background: #06183099;
+    padding: clamp(1rem, 2vw, 2rem);
+    border: 1px solid #4178a8;
+    border-radius: 16px;
+}
+
+.hours input {
+    display: block;
+    width: 100%;
+    accent-color: #00caff;
+    cursor: pointer;
+    height: 44px;
+}
+
+.scale {
+    display: flex;
+    justify-content: space-between;
+    color: #b8d9ff;
+}
+
+.hours output {
+    display: block;
+    font-weight: 700;
+    font-size: clamp(1rem, 1.6vw, 1.4rem);
+    margin-top: 1em;
+    color: #56ddff;
+}
+
+@media (max-width: 1100px) {
+    .workflow ol { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 850px) {
+    .project-wrap { width: min(90%, 680px); }
+    .project-hero .project-wrap, .example { grid-template-columns: 100%; gap: 1.5rem; }
+}
+
+@media (max-width: 570px) {
+    .workflow ol { grid-template-columns: 1fr; }
+    .project-hero h1 { font-size: clamp(2rem, 9vw, 2.8rem); }
+}
