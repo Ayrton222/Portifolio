@@ -133,12 +133,11 @@
                     <div class="project-content">
                         <h3>Sennas Evolution Automotive</h3>
                         <p>Gestão de oficinas mecânicas, do agendamento ao recebimento, com orçamentos e ordens de serviço.</p>
-                        <button type="button" class="btn primary" aria-haspopup="dialog" aria-label="Ver Projeto Sennas Evolution Automotive">
+                        <a class="btn primary" href="automotive.html" aria-label="Ver Projeto Sennas Evolution Automotive">
                             Ver Projeto
                             <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
-                        </button>
+                        </a>
                     </div>
-                    <p hidden>O Automotive reúne os cadastros de clientes e veículos, a agenda da oficina e o controle financeiro. A equipe pode acompanhar cada serviço desde o orçamento até o recebimento.</p>
                 </article>
 
                 <article class="project-card">
@@ -167,31 +166,7 @@
                     </div>
                 </article>
             </div>
-
-            <dialog class="project-preview" aria-labelledby="preview-title">
-                <form method="dialog">
-                    <h3 id="preview-title"></h3>
-                    <button aria-label="Fechar prévia" autofocus>×</button>
-                </form>
-                <img alt="">
-                <p></p>
-            </dialog>
         </section>
     </main>
-
-    <script>
-        const preview = document.querySelector('.project-preview');
-        for (const button of document.querySelectorAll('.project-card button')) {
-            button.addEventListener('click', () => {
-                const card = button.closest('.project-card');
-                const image = card.querySelector('img');
-                preview.querySelector('img').src = image.src;
-                preview.querySelector('img').alt = image.alt;
-                preview.querySelector('h3').textContent = card.querySelector('h3').textContent;
-                preview.querySelector('p').textContent = card.querySelector('[hidden]').textContent;
-                preview.showModal();
-            });
-        }
-    </script>
 </body>
 </html>

@@ -184,7 +184,7 @@ header, .project-hero {
     font-size: .85rem;
 }
 
-.hours {
+.estimate, .hours {
     background: #06183099;
     padding: clamp(1rem, 2vw, 2rem);
     border: 1px solid #4178a8;
@@ -225,4 +225,79 @@ header, .project-hero {
 @media (max-width: 570px) {
     .workflow ol { grid-template-columns: 1fr; }
     .project-hero h1 { font-size: clamp(2rem, 9vw, 2.8rem); }
+}
+
+.estimate dl {
+    margin-block: 1rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.estimate dl div {
+    display: flex;
+    justify-content: space-between;
+    gap: .75rem;
+    padding-block: .45rem;
+}
+
+.estimate dd {
+    white-space: nowrap;
+}
+
+.estimate dl div:last-child {
+    border-top: 1px solid #4178a8;
+    font-weight: 700;
+}
+
+.estimate [role="status"] {
+    color: #56ddff;
+    font-weight: 600;
+}
+
+.estimate button {
+    width: 100%;
+    min-height: 44px;
+    margin-top: 1rem;
+    padding-inline: .5rem;
+    background: linear-gradient(130deg, #006de6, #004acc);
+}
+
+.demo-picker {
+    display: flex;
+    background: #07182f;
+}
+
+.demo-picker button {
+    flex: 1;
+    min-height: 46px;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    color: #c6ddf7;
+    background: transparent;
+    font: 600 clamp(.85rem, 1.2vw, 1rem) Roboto, Arial, sans-serif;
+    cursor: pointer;
+}
+
+.demo-picker span {
+    margin-left: .35em;
+    font-size: .85em;
+    font-weight: 400;
+}
+
+.demo-picker button:hover {
+    background: #10315a;
+}
+
+.demo-picker button[aria-pressed="true"] {
+    background: #103967;
+    color: white;
+    border-color: var(--accent);
+}
+
+.demo-picker button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: -5px;
+}
+
+.demo:fullscreen .demo-picker {
+    display: none;
 }
