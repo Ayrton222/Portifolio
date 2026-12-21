@@ -42,7 +42,7 @@
                     Contato
                 </a>
             </div>
-            <a class="btn primary" href="https://www.linkedin.com/in/ayrton-senna-cabani-bastos-520375231/">
+            <a class="btn primary" href="#contato">
                 <svg aria-hidden="true"><use href="#send"/></svg> Fale Comigo
             </a>
         </nav>
@@ -70,7 +70,7 @@
                                 Baixar Currículo
                         </button>
                     </div>
-                    <div class="button-pages" id="contato">
+                    <div class="button-pages">
                         <a href="https://www.linkedin.com/in/ayrton-senna-cabani-bastos-520375231/" aria-label="LinkedIn">
                             <svg aria-hidden="true">
                                 <use href="#linkedin"/>
@@ -167,6 +167,67 @@
                 </article>
             </div>
         </section>
+
+        <section class="contact" id="contato" aria-labelledby="contact-title">
+            <div class="contact-wrap">
+                <div>
+                    <p class="intro">Contato</p>
+                    <h2 id="contact-title">Vamos <span>conversar?</span></h2>
+                    <p>Tem um projeto em mente ou uma oportunidade de trabalho? Me conte o que você precisa.</p>
+                    <div class="contact-email">
+                        <a href="mailto:ayrton.cabani67@gmail.com">
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+                            ayrton.cabani67@gmail.com
+                        </a>
+                        <button type="button" aria-label="Copiar e-mail" title="Copiar e-mail" hidden>
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></svg>
+                        </button>
+                    </div>
+                    <p class="copy-status" role="status"></p>
+                </div>
+                <div class="contact-profiles">
+                    <a href="https://www.linkedin.com/in/ayrton-senna-cabani-bastos-520375231/" target="_blank" rel="noopener">
+                        <svg aria-hidden="true"><use href="#linkedin"/></svg>
+                        <span><strong>LinkedIn</strong>Ayrton Bastos</span>
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/ayrton_cabani/" target="_blank" rel="noopener">
+                        <svg aria-hidden="true"><use href="#instagram"/></svg>
+                        <span><strong>Instagram</strong>@ayrton_cabani</span>
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+                    </a>
+                    <a href="https://github.com/Ayrton222" target="_blank" rel="noopener">
+                        <svg aria-hidden="true"><use href="#github"/></svg>
+                        <span><strong>GitHub</strong>Ayrton222</span>
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
+    <footer class="contact-footer">
+        <div>
+            <span>© Ayrton Bastos</span>
+            <a href="#inicio">Voltar ao topo
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></svg>
+            </a>
+        </div>
+    </footer>
+    <script>
+        const copyEmail = document.querySelector('.contact-email button');
+        const copyStatus = document.querySelector('.copy-status');
+        if (navigator.clipboard?.writeText) {
+            copyEmail.hidden = false;
+            copyEmail.addEventListener('click', async () => {
+                const address = document.querySelector('.contact-email a').textContent.trim();
+                try {
+                    await navigator.clipboard.writeText(address);
+                    copyStatus.textContent = 'E-mail copiado!';
+                } catch {
+                    copyStatus.textContent = 'Selecione o endereço para copiar manualmente.';
+                }
+            });
+        }
+    </script>
 </body>
 </html>
