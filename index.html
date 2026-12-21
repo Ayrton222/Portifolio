@@ -187,15 +187,39 @@
                     <h2 id="contact-title">Vamos <span>conversar?</span></h2>
                     <p>Tem um projeto em mente ou uma oportunidade de trabalho? Me conte o que você precisa.</p>
                     <div class="contact-email">
-                        <a href="mailto:ayrton.cabani67@gmail.com">
+                        <span class="email-address">
                             <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
                             ayrton.cabani67@gmail.com
-                        </a>
+                        </span>
                         <button type="button" aria-label="Copiar e-mail" title="Copiar e-mail" hidden>
                             <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></svg>
                         </button>
                     </div>
                     <p class="copy-status" role="status"></p>
+                    <details class="contact-draft" hidden>
+                        <summary>
+                            <svg aria-hidden="true"><use href="#send"/></svg>
+                            Escrever uma mensagem
+                        </summary>
+                        <form>
+                            <div class="draft-fields">
+                                <label>Nome
+                                    <input name="nome" autocomplete="name" required maxlength="100" placeholder="Seu nome">
+                                </label>
+                                <label>Empresa <span>(opcional)</span>
+                                    <input name="empresa" autocomplete="organization" maxlength="100" placeholder="Nome da empresa">
+                                </label>
+                            </div>
+                            <label>Sobre o projeto ou a oportunidade
+                                <textarea name="mensagem" rows="4" required maxlength="1000" placeholder="O que você precisa? Se houver um prazo, inclua aqui."></textarea>
+                            </label>
+                            <p>Você poderá revisar a mensagem no WhatsApp antes de enviar.</p>
+                            <button type="submit" class="btn primary">
+                                <svg aria-hidden="true"><use href="#whatsapp"/></svg>
+                                Abrir no WhatsApp
+                            </button>
+                        </form>
+                    </details>
                 </div>
                 <div class="contact-profiles">
                      <a href="https://wa.me/5511972367924?text=Ol%C3%A1%2C%20Ayrton!%20Tudo%20bem%3F%20Conheci%20seu%20trabalho%20atrav%C3%A9s%20do%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade%20ou%20projeto." target="_blank" rel="noopener">
@@ -231,12 +255,40 @@
         </div>
     </footer>
     <script>
+        const draft = document.querySelector('.contact-draft');
+        const form = draft.querySelector('form');
+        form.addEventListener('input', event => event.target.setCustomValidity(''));
+        form.addEventListener('submit', event => {
+            event.preventDefault();
+            const { nome, empresa, mensagem } = form.elements;
+            for (const field of [nome, mensagem]) {
+                if (!field.value.trim()) {
+                    field.setCustomValidity('Preencha este campo.');
+                    field.reportValidity();
+                    return;
+                }
+            }
+
+            const company = empresa.value.trim();
+            const message = [
+                'Olá, Ayrton! Meu nome é ' + nome.value.trim() + '.',
+                ...(company ? ['Empresa: ' + company] : []),
+                '',
+                mensagem.value.trim()
+            ].join('\r\n');
+
+            const link = new URL(document.querySelector('.contact-profiles a[href^="https://wa.me/"]').href);
+            link.searchParams.set('text', message);
+            window.open(link.href, '_blank', 'noopener');
+        });
+        draft.hidden = false;
+
         const copyEmail = document.querySelector('.contact-email button');
         const copyStatus = document.querySelector('.copy-status');
         if (navigator.clipboard?.writeText) {
             copyEmail.hidden = false;
             copyEmail.addEventListener('click', async () => {
-                const address = document.querySelector('.contact-email a').textContent.trim();
+                const address = document.querySelector('.email-address').textContent.trim();
                 try {
                     await navigator.clipboard.writeText(address);
                     copyStatus.textContent = 'E-mail copiado!';
