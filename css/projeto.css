@@ -301,3 +301,11 @@ header, .project-hero {
 .demo:fullscreen .demo-picker {
     display: none;
 }
+
+.example blockquote {
+    margin-block: 1rem;
+    padding: .9rem 1rem;
+    background: #11385d;
+    border-radius: 0 14px 14px 14px;
+    line-height: 1.5;
+}
