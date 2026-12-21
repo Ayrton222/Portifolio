@@ -643,3 +643,33 @@ h1 {
     .contact-email, .contact-email a { gap: .4rem; }
     .contact-footer > div { flex-wrap: wrap; font-size: .85rem; }
 }
+
+/* Rodape das paginas internas */
+body:has(> .inner-footer) {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.inner-footer {
+    margin-top: auto;
+}
+
+.inner-footer > div {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+}
+
+.inner-footer .btn {
+    color: white;
+    background: linear-gradient(130deg, #006de6, #004acc);
+}
+
+.inner-footer a:last-child {
+    justify-self: end;
+}
+
+@media (max-width: 560px) {
+    .inner-footer > div { grid-template-columns: 1fr auto; }
+    .inner-footer .btn { grid-area: 1 / 1 / 2 / -1; }
+}
