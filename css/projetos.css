@@ -1,0 +1,107 @@
+﻿.catalog-hero {
+    background: linear-gradient(100deg, #051126ee, #03112866),
+        #061329 url("../imagens/section-about-me2.png") center / cover;
+}
+
+.catalog-wrap {
+    width: min(94%, 1570px);
+    margin: auto;
+    padding-block: clamp(2rem, 3.5vw, 3.5rem);
+}
+
+.catalog-wrap a {
+    display: inline-flex;
+    align-items: center;
+    gap: .5em;
+    color: #bedfff;
+}
+
+.catalog-wrap a:hover { text-decoration: underline; }
+
+.catalog-wrap h1 {
+    margin-block: .45em .25em;
+    font-size: clamp(2.1rem, 4.2vw, 4rem);
+    line-height: 1.06;
+}
+
+.catalog-wrap span { color: var(--accent); }
+
+.catalog-wrap p {
+    max-width: 58ch;
+    font-size: clamp(1rem, 1.3vw, 1.2rem);
+    line-height: 1.5;
+    color: #e0edff;
+}
+
+.catalog-tools:not([hidden]) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .8rem;
+    margin-bottom: 1.25rem;
+    color: #374963;
+    font-weight: 600;
+}
+
+.catalog-tools label {
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    width: min(100%, 30rem);
+    background: white;
+    border: 1px solid #b7cde7;
+    border-radius: 12px;
+    padding-inline: .9rem;
+    color: #0059d1;
+}
+
+.catalog-tools label:focus-within {
+    outline: 2px solid #006be6;
+    outline-offset: 2px;
+}
+
+.catalog-tools input {
+    min-width: 0;
+    flex: 1;
+    height: 48px;
+    border: none;
+    outline: none;
+    color: #081731;
+    font: 400 1rem Roboto, Arial, sans-serif;
+}
+
+.catalog-tools input::placeholder { color: #526580; }
+
+.catalog .project-card[hidden] { display: none; }
+
+.catalog .category {
+    color: #004eb5;
+    background: #e6f1ff;
+    border-radius: 1rem;
+    padding: .35em .75em;
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+#lista-projetos {
+    display: grid;
+    gap: clamp(2rem, 3vw, 3rem);
+}
+
+.project-group { min-width: 0; }
+.project-group h2 { margin-bottom: 1rem; }
+
+.empty-search {
+    padding: 2rem 1rem;
+    background: white;
+    text-align: center;
+    border-radius: 18px;
+}
+
+.empty-search button { margin: 1rem auto 0; }
+
+@media (max-width: 700px) {
+    .catalog-wrap { width: min(90%, 520px); }
+    .catalog-tools input::placeholder { font-size: .85rem; }
+}

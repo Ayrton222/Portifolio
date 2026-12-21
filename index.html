@@ -1,193 +1,302 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ayrton Senna</title>
-
-    <!-- Icone -->
-    <link rel="shortcut icon" href="imagens/icon.png">
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css">
-
-    <!-- JS -->
-    <script src="js/script.js" defer></script>
-    <script src="js/particles.min.js" defer></script>
-    <script src="js/bg.js" defer></script>
-    <script src="js/popup.js" defer></script>
-
+    <title>Ayrton Bastos | Desenvolvedor de Sistemas</title>
+    <link rel="shortcut icon" href="imagens/icon_site.png" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/menu.js" defer></script>
 </head>
-<body>
-    <div id="particles-js"></div>
+<body id="inicio">
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></symbol>
+        <symbol id="send" viewBox="0 0 24 24"><path d="M22 2 2 11l8 3 3 8 9-20Zm0 0L10 14"/></symbol>
+        <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+        <symbol id="monitor" viewBox="0 0 24 24"><rect x="1" y="3" width="22" height="15" rx="2"/><path d="M12 18v4m-5 0h10"/></symbol>
+        <symbol id="layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></symbol>
+        <symbol id="rocket" viewBox="0 0 24 24"><path d="M8 13C10 7 15 2 22 2c0 7-5 12-11 14Zm2-4C6 8 4 10 2 13h6m7 1c1 4-1 6-4 8v-6m-4 1c-3 0-4 2-5 5 3-1 5-2 5-5Z"/><circle cx="16" cy="8" r="1.6"/></symbol>
+        <symbol id="whatsapp" viewBox="0 0 24 24">
+            <path d="M3.6 17.1A10 10 0 1 1 7 20.65L2 22Z" stroke-width="1.8"/>
+            <path fill="currentColor" stroke="none" d="M8.3 6.7c.3 0 .5.1.65.46l1.05 2.5c.12.29.05.51-.13.75l-.83 1c-.14.16-.16.31-.04.52a8.45 8.45 0 0 0 3.98 3.41c.25.11.43.1.61-.11l1.13-1.39c.19-.24.4-.29.67-.18l2.54 1.2c.27.14.39.22.37.54-.05.92-.39 1.69-1.13 2.17-.81.54-1.81.73-2.87.41-4.19-1.25-7.92-5.1-8.31-7.82-.2-1.33.25-2.42 1.13-3.2.25-.22.49-.26.76-.26Z"/>
+        </symbol>
+        <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 8h4v14H2zM4 1a2.4 2.4 0 1 1 0 4.8A2.4 2.4 0 0 1 4 1ZM9 8h4v2c2-4 9-4 9 4v8h-4v-8c0-4-5-4-5 0v8H9Z"/></symbol>
+        <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1a11 11 0 0 0-3.5 21.43c.55.1.75-.24.75-.53v-2.05c-3.06.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.68.08-.67.08-.67 1.1.08 1.68 1.14 1.68 1.14.98 1.68 2.57 1.2 3.2.92.1-.71.39-1.2.7-1.47-2.44-.28-5-1.22-5-5.44 0-1.2.42-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .93-.3 3.03 1.13a10.5 10.5 0 0 1 5.52 0c2.1-1.43 3.02-1.13 3.02-1.13.61 1.51.23 2.63.12 2.91.7.77 1.13 1.75 1.13 2.95 0 4.23-2.57 5.16-5.02 5.43.4.34.75 1 .75 2.04v3.01c0 .3.2.64.76.53A11 11 0 0 0 12 1Z"/></symbol>
+        <symbol id="instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.5"/><circle cx="18" cy="6" r=".6"/></symbol>
+    </svg>
 
-    <nav class="barra-menu">
-            <a href="index.html"><img src="imagens/icon.png" id="foto-logo"></a>
-                <div class="barra-nevacao">
-                    <a href="" class="nav-link">home</a>
-                    <a href="" class="nav-link">Experiências Profissionais</a>
-                    <a href="" class="nav-link">Portifolio</a>
-                 </div>
-
-                 <!-- Navbar Mobiel -->
-
-                 <a href="#" class="botaomenu" alt="barra de navegação compactada">
-                    <span class="bar" id="bar1"></span>
-                    <span class="bar" id="bar2"></span>
-                    <span class="bar" id="bar3"></span>
+    <header>
+        <nav class="barra-menu" aria-label="Principal">
+            <a class="marca" href="#inicio">
+                <img src="imagens/logo.png" alt="Ayrton Bastos — Desenvolvedor de Sistemas">
+            </a>
+            <button class="menu-toggle" type="button" hidden aria-label="Menu principal"
+                    aria-expanded="false" aria-controls="menu-links">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M3 5h18M3 12h18M3 19h18"/>
+                    <path d="M5 5l14 14M19 5 5 19"/>
+                </svg>
+            </button>
+            <div class="barra-navegacao" id="menu-links">
+                <a href="#inicio" aria-current="page">
+                    Home
                 </a>
-    </nav>
-        <center>
-            <div class="conteudo">
-                <div class="post">
-                    <div class="about-me">
-                        <div class="foto">
-                            <img src="imagens/logo.jpeg" id="about-me-foto">
-                        </div>
-                            <div class="text-post-space">
-                                <h3>Quem sou</h3>
-                                <p>Meu nome é Ayrton Senna Cabani Bastos, tenho 19 años e sou Técnico em Desenvolvimento de Sistemas. 
-                                    Faço faculdade de Desenvolvimento de Software Multiplataforma, and I really like web development.
-                                </p>
-                                <br>
-                                    <p class="more">
-                                        Você também pode me conhecer melhor aqui
-                                    </p>
-                                        <br>
-                                        <div class="horizontal-icons" id="about-me">
-                                            <a href="https://www.linkedin.com/in/ayrton-senna-cabani-bastos-520375231/" target = "_blank">
-                                                <img src = "https://img.shields.io/badge/-Linkedin-black?style=for-the-badge&logo=linkedin&logoColor=white">
-                                            </a>
-                                            <a href="https://github.com/Ayrton222">
-                                                <img src = "https://img.shields.io/badge/-Github-black?style=for-the-badge&logo=github&logoColor=white">
-                                            </a>
-                                            <a href="https://www.instagram.com/ayrton_cabani/">
-                                                <img src = "https://img.shields.io/badge/-Instagram-black?style=for-the-badge&logo=instagram&logoColor=white">
-                                            </a>
-                                        </div>
-                                </div>
-                        </div>
-                    </div>
+                <a href="sobre.html">
+                    Sobre mim
+                </a>
+                <a href="projetos.html">
+                    Projetos
+                </a>
+                <a href="#contato">
+                    Contato
+                </a>
+            </div>
+            <a class="btn primary" href="#contato">
+                <svg aria-hidden="true"><use href="#send"/></svg> Fale Comigo
+            </a>
+        </nav>
+    </header>
 
-
-            <div class="post">
-                <div class="aprendizado">
-                    <div class="foto-post-space">
-                        <p class="foto-post">&#128187; &#127760;</p>
+    <main>
+        <section class="about-me" aria-labelledby="nome">
+            <div class="content-about-me">
+                <div class="description-me">
+                    <p class="intro">Olá, eu sou</p>
+                    <h1 id="nome">Ayrton Senna</h1>
+                    <p class="role">Desenvolvedor de Sistemas</p>
+                    <p class="description-about-me">Desenvolvo sistemas e soluções web. Uno programação, design e tecnologia para criar projetos eficientes e de alto impacto.</p>
+                    <div class="buttons-actions">
+                        <a class="btn primary" href="#projetos">
+                            <svg aria-hidden="true">
+                                <use href="#code"/>
+                            </svg> 
+                            Ver Projetos
+                        </a>
+                        <button class="btn" onclick="window.open('docs/curriculo.pdf', '_blank')">
+                            <svg aria-hidden="true">
+                                <use href="#download"/>
+                            </svg> 
+                                Baixar Currículo
+                        </button>
                     </div>
-                    <div class="text-post-space">
-                        <h3>O que ando aprendendo</h3>
-                        <p>Atualmente estou me dedicando a aprender algumas tecnologias referentes a 
-                        Programação Web. Além disso, por gostar bastante de FrontEnd em geral eu 
-                        também estou fazendo Curso de Desing Grafico.
-                        </p>
-                        <br>
-                        <p class="more-hobbie">
-                        Fora do ambiente profissional meu novo hobbie é aprender Desing Grafico
-                        </p>
+                    <div class="button-pages">
+                        <a href="https://www.linkedin.com/in/ayrton-senna-cabani-bastos-520375231/" aria-label="LinkedIn">
+                            <svg aria-hidden="true">
+                                <use href="#linkedin"/>
+                            </svg></a>
+                        <a href="https://github.com/Ayrton222" aria-label="GitHub">
+                            <svg aria-hidden="true">
+                                <use href="#github"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/ayrton_cabani/" aria-label="Instagram">
+                            <svg aria-hidden="true">
+                                <use href="#instagram"/>
+                            </svg>
+                        </a>
                     </div>
                 </div>
+
+                <div class="image-about-me">
+                    <img src="imagens/about-me-transparente.png" width="1000" height="1500" alt="Ayrton Bastos com traje de formatura">
+                </div>
+
+                <ul class="skills" aria-label="Áreas de atuação">
+                    <li>
+                        <svg aria-hidden="true">
+                            <use href="#code"/>
+                        </svg> 
+                        <div><strong>Desenvolvimento Web</strong>Sistemas, integrações e APIs</div>
+                    </li>
+                    <li>
+                        <svg aria-hidden="true">
+                            <use href="#layers"/>
+                        </svg> 
+                        <div><strong>Soluções Multiplataforma</strong>Web, desktop e integrações</div>
+                    </li>
+                    <li>
+                        <svg aria-hidden="true">
+                            <use href="#rocket"/>
+                        </svg> 
+                        <div><strong>Foco em Resultados</strong>Qualidade, desempenho e usabilidade</div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="projects" id="projetos" aria-labelledby="titulo-projetos">
+            <div class="projects-intro">
+                <h2 id="titulo-projetos">
+                    <svg aria-hidden="true"><use href="#code"/></svg>
+                    Projetos em Destaque
+                </h2>
+                <a href="projetos.html">
+                    Mais projetos
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+                </a>
             </div>
 
-            <div class="post">
-                <div class="certificacoes">
-                    <div class="foto-post-space">
-                        <p class="foto-post"> &#128187; &#127760; </p>
+            <div class="project-list" id="lista-projetos">
+                <article class="project-card">
+                    <img src="imagens/sennas_evolution_automotive.png" width="1672" height="941"
+                         alt="Tela do sistema Automotive em um notebook">
+                    <div class="project-content">
+                        <h3>Sennas Evolution Automotive</h3>
+                        <p>Gestão de oficinas mecânicas, do agendamento ao recebimento, com orçamentos e ordens de serviço.</p>
+                        <a class="btn primary" href="automotive.html" aria-label="Ver Projeto Sennas Evolution Automotive">
+                            Ver Projeto
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+                        </a>
                     </div>
-                    <div class="text-post-space">
-                        <h3 class="cert">Minhas certificações</h3>
-                        <p>
-                        <li onclick="showModal()">
-                            Inglês
-                        </li>
-                        <li onclick="showEtec()">
-                            Tecnico em Desenvolvimento de Sistemas
-                        </li>
-                        <li onclick="showEuroFarma()">
-                            Desing Grafico
-                        </li>
-                        <li onclick="showSenai()">
-                            Codificação e Programação
-                        </li>
-                        <li onclick="showDio()">
-                            Desenvolvimento Web DIO
-                        </li>
-                        <li onclick="showUdemy()">
-                            Desenvolvimento Web Udemy
-                        </li>
-                        <li onclick="showFatec()">
-                            Desenvolvimento de Software Multiplataforma
-                        </li>
-                        </p>
+                </article>
+
+                <article class="project-card">
+                    <img src="imagens/sennas_evolution_flow_2.png" width="1672" height="941"
+                         alt="Tela do sistema Flow em um notebook">
+                    <div class="project-content">
+                        <h3>Sennas Evolution Flow</h3>
+                        <p>Agenda inteligente que reúne compromissos, tarefas e controle financeiro para organizar a rotina.</p>
+                        <a class="btn primary" href="flow.html" aria-label="Ver Projeto Sennas Evolution Flow">
+                            Ver Projeto
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+                        </a>
                     </div>
-                </div> 
+                </article>
+
+                <article class="project-card">
+                    <img src="imagens/sennas_evolution_academy_2.png" width="1672" height="941"
+                         alt="Tela do sistema Academy em um notebook">
+                    <div class="project-content">
+                        <h3>Sennas Evolution Academy</h3>
+                        <p>Gestão de cursos profissionalizantes com cadastro de alunos, matrículas e acompanhamento de turmas.</p>
+                        <a class="btn primary" href="academy.html" aria-label="Ver Projeto Sennas Evolution Academy">
+                            Ver Projeto
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </article>
             </div>
+        </section>
+
+        <section class="contact" id="contato" aria-labelledby="contact-title">
+            <div class="contact-wrap">
+                <div>
+                    <p class="intro">Contato</p>
+                    <h2 id="contact-title">Vamos <span>conversar?</span></h2>
+                    <p>Tem um projeto em mente ou uma oportunidade de trabalho? Me conte o que você precisa.</p>
+                    <div class="contact-email">
+                        <span class="email-address">
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+                            ayrton.cabani67@gmail.com
+                        </span>
+                        <button type="button" aria-label="Copiar e-mail" title="Copiar e-mail" hidden>
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></svg>
+                        </button>
+                    </div>
+                    <p class="copy-status" role="status"></p>
+                    <details class="contact-draft" hidden>
+                        <summary>
+                            <svg aria-hidden="true"><use href="#send"/></svg>
+                            Escrever uma mensagem
+                        </summary>
+                        <form>
+                            <div class="draft-fields">
+                                <label>Nome
+                                    <input name="nome" autocomplete="name" required maxlength="100" placeholder="Seu nome">
+                                </label>
+                                <label>Empresa <span>(opcional)</span>
+                                    <input name="empresa" autocomplete="organization" maxlength="100" placeholder="Nome da empresa">
+                                </label>
+                            </div>
+                            <label>Sobre o projeto ou a oportunidade
+                                <textarea name="mensagem" rows="4" required maxlength="1000" placeholder="O que você precisa? Se houver um prazo, inclua aqui."></textarea>
+                            </label>
+                            <p>Você poderá revisar a mensagem no WhatsApp antes de enviar.</p>
+                            <button type="submit" class="btn primary">
+                                <svg aria-hidden="true"><use href="#whatsapp"/></svg>
+                                Abrir no WhatsApp
+                            </button>
+                        </form>
+                    </details>
+                </div>
+                <div class="contact-profiles">
+                     <a href="https://wa.me/5511972367924?text=Ol%C3%A1%2C%20Ayrton!%20Tudo%20bem%3F%20Conheci%20seu%20trabalho%20atrav%C3%A9s%20do%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade%20ou%20projeto." target="_blank" rel="noopener">
+                        <svg aria-hidden="true"><use href="#whatsapp"/></svg>
+                        <span><strong>WhatsApp</strong>Ayrton Senna</span>
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/ayrton-senna-cabani-bastos-520375231/" target="_blank" rel="noopener">
+                        <svg aria-hidden="true"><use href="#linkedin"/></svg>
+                        <span><strong>LinkedIn</strong>Ayrton Bastos</span>
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/ayrton_cabani/" target="_blank" rel="noopener">
+                        <svg aria-hidden="true"><use href="#instagram"/></svg>
+                        <span><strong>Instagram</strong>@ayrton_cabani</span>
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+                    </a>
+                    <a href="https://github.com/Ayrton222" target="_blank" rel="noopener">
+                        <svg aria-hidden="true"><use href="#github"/></svg>
+                        <span><strong>GitHub</strong>Ayrton222</span>
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="contact-footer">
+        <div>
+            <span>© Ayrton Bastos</span>
+            <a href="#inicio">Voltar ao topo
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></svg>
+            </a>
         </div>
+    </footer>
+    <script>
+        const draft = document.querySelector('.contact-draft');
+        const form = draft.querySelector('form');
+        form.addEventListener('input', event => event.target.setCustomValidity(''));
+        form.addEventListener('submit', event => {
+            event.preventDefault();
+            const { nome, empresa, mensagem } = form.elements;
+            for (const field of [nome, mensagem]) {
+                if (!field.value.trim()) {
+                    field.setCustomValidity('Preencha este campo.');
+                    field.reportValidity();
+                    return;
+                }
+            }
 
-</center>
-    <!-- POP UPS -->
+            const company = empresa.value.trim();
+            const message = [
+                'Olá, Ayrton! Meu nome é ' + nome.value.trim() + '.',
+                ...(company ? ['Empresa: ' + company] : []),
+                '',
+                mensagem.value.trim()
+            ].join('\r\n');
 
-    <div class="modal" id="modal">
-        <div class="modal-content">
-            <span class="close-button" onclick="closeModal()">&times;</span>
-            <h3>Ingles Intermediario</h3>
-            <p>Realizei o curso de Inglês no Instituto Nossa Senhora de Fatima em <strong> 2018 </strong></p>
-        </div>
-    </div>
+            const link = new URL(document.querySelector('.contact-profiles a[href^="https://wa.me/"]').href);
+            link.searchParams.set('text', message);
+            window.open(link.href, '_blank', 'noopener');
+        });
+        draft.hidden = false;
 
-    <div class="etec" id="etec">
-        <div class="etec-content">
-            <span class="close-button" onclick="closeEtec()">&times;</span>
-            <h3>Tecnico em Desenvolvimento de Sistemas</h3>
-            <p>Realizei o curso Tecnico em Desenvolvimento de Sistemas na ETEC Irmã Agostina em <strong> 2020-2021 </strong></p>
-        </div>
-    </div>
-
-    <div class="eurofarma" id="eurofarma">
-        <div class="eurofarma-content">
-            <span class="close-button" onclick="closeEuroFarma()">&times;</span>
-            <h3>Desing Grafico</h3>
-            <p>Realizei o curso Desing Grafico no Instituto Eurofarma em <strong> 2021 </strong></p>
-        </div>
-    </div>
-
-    <div class="senai" id="senai">
-        <div class="senai-content">
-            <span class="close-button" onclick="closeSenai()">&times;</span>
-            <h3>Codificação e Programação - SIC</h3>
-            <p>Realizei o curso Codificação e Programação Samsung Inovation Campus  no Senai Anchieta com parceira com a Samsung em <strong> 2021 </strong></p>
-        </div>
-    </div>
-
-
-    <div class="dio" id="dio">
-        <div class="dio-content">
-            <span class="close-button" onclick="closeDio()">&times;</span>
-            <h3>Desenvolvimento Web - DIO</h3>
-            <p>Realizei o curso Desenvolvimento Web Digital Innovation One  na plataforma da DIO em <strong> 2021 </strong></p>
-        </div>
-    </div>
-
-    <div class="udemy" id="udemy">
-        <div class="udemy-content">
-            <span class="close-button" onclick="closeUdemy()">&times;</span>
-            <h3>Desenvolvimento Web - Udemy</h3>
-            <p>Realizei o curso Desenvolvimento Web na plataforma da Udemy em <strong> 2022 </strong></p>
-        </div>
-    </div>
-
-    <div class="fatec" id="fatec">
-        <div class="fatec-content">
-            <span class="close-button" onclick="closeFatec()">&times;</span>
-            <h3>Desenvolvimento de Software Multiplataforma</h3>
-            <p>Estou cursando o curso Tecnologo Superiro de Desenvolvimento de Software Multiplataforma na universidade Fatec Zona Sul em <strong> 2022 - 2024 </strong></p>
-        </div>
-    </div>
-
+        const copyEmail = document.querySelector('.contact-email button');
+        const copyStatus = document.querySelector('.copy-status');
+        if (navigator.clipboard?.writeText) {
+            copyEmail.hidden = false;
+            copyEmail.addEventListener('click', async () => {
+                const address = document.querySelector('.email-address').textContent.trim();
+                try {
+                    await navigator.clipboard.writeText(address);
+                    copyStatus.textContent = 'E-mail copiado!';
+                } catch {
+                    copyStatus.textContent = 'Selecione o endereço para copiar manualmente.';
+                }
+            });
+        }
+    </script>
 </body>
 </html>
