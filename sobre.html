@@ -1,0 +1,182 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A estrada até aqui | Ayrton Bastos</title>
+    <link rel="shortcut icon" href="imagens/icon_site.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel='stylesheet' href='css/sobre.css'>
+    <script src="js/menu.js" defer></script>
+</head>
+<body id="inicio">
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="send" viewBox="0 0 24 24"><path d="M22 2 2 11l8 3 3 8 9-20Zm0 0L10 14"/></symbol>
+    </svg>
+
+    <header>
+        <nav class="barra-menu" aria-label="Principal">
+            <a class="marca" href="index.html">
+                <img src="imagens/logo.png" alt="Ayrton Bastos — Desenvolvedor de Sistemas">
+            </a>
+            <button class="menu-toggle" type="button" hidden aria-label="Menu principal"
+                    aria-expanded="false" aria-controls="menu-links">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M3 5h18M3 12h18M3 19h18"/>
+                    <path d="M5 5l14 14M19 5 5 19"/>
+                </svg>
+            </button>
+            <div class="barra-navegacao" id="menu-links">
+                <a href="index.html">
+                    Home
+                </a>
+                <a href="sobre.html" aria-current="page">
+                    Sobre mim
+                </a>
+                <a href="projetos.html">
+                    Projetos
+                </a>
+                <a href="index.html#contato">
+                    Contato
+                </a>
+            </div>
+            <a class="btn primary" href="index.html#contato">
+                <svg aria-hidden="true"><use href="#send"/></svg> Fale Comigo
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bio" aria-labelledby="title">
+            <div>
+                <p class="intro">Sobre mim</p>
+                <h1 id="title">A estrada <span>até aqui</span></h1>
+                <p>Sou Ayrton Bastos, desenvolvedor full stack. Comecei criando um sistema para agendar horários em salões de beleza. Hoje, conecto sistemas e automatizo tarefas para equipes que atendem clientes.</p>
+                <p>Gosto de entender como as pessoas trabalham antes de escrever código. Na faculdade, descobri o quanto gosto de ajudar outros alunos a programar. Hoje, também estudo inteligência artificial.</p>
+                <a class="btn primary" href="docs/curriculo.pdf" download>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg>
+                    Baixar currículo
+                </a>
+            </div>
+            <div class="portrait">
+                <img src="imagens/about-me-transparente.png" alt="Ayrton Bastos na formatura">
+            </div>
+        </section>
+
+        <section class="journey" aria-labelledby="journey-title">
+            <div class="journey-heading">
+                <h2 id="journey-title">Minha trajetória</h2>
+                <p>Escolha uma etapa para conhecer a história.</p>
+            </div>
+            <div class="route">
+                <svg class="map" viewBox="0 0 1000 380" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                        <pattern id="grid" width="70" height="45" patternUnits="userSpaceOnUse" patternTransform="skewX(-24) rotate(-6)">
+                            <path d="M70 0H0V45" stroke="#70bbfa" stroke-opacity=".13" stroke-width="1"/>
+                        </pattern>
+                        <path id="road" d="M125 350C235 350 255 270 375 270S510 318 625 318 765 196 875 196"/>
+                        <path id="contour" d="M-185 8C-170-42-43-79 12-57S193-62 185-8 62 58 0 41-205 69-185 8Z"/>
+                    </defs>
+                    <rect width="1000" height="380" fill="url(#grid)" stroke="none"/>
+                    <g stroke="#448cb2" opacity=".22" stroke-width="1">
+                        <use href="#contour" transform="translate(170 245) rotate(-16) scale(0.32)"/><use href="#contour" transform="translate(854 323) rotate(-12) scale(0.32)"/>
+                        <use href="#contour" transform="translate(170 245) rotate(-16) scale(0.51)"/><use href="#contour" transform="translate(854 323) rotate(-12) scale(0.51)"/>
+                        <use href="#contour" transform="translate(170 245) rotate(-16) scale(0.7)"/><use href="#contour" transform="translate(854 323) rotate(-12) scale(0.7)"/>
+                        <use href="#contour" transform="translate(170 245) rotate(-16) scale(0.89)"/><use href="#contour" transform="translate(854 323) rotate(-12) scale(0.89)"/>
+                        <use href="#contour" transform="translate(170 245) rotate(-16) scale(1.08)"/><use href="#contour" transform="translate(854 323) rotate(-12) scale(1.08)"/>
+                        <use href="#contour" transform="translate(170 245) rotate(-16) scale(1.27)"/><use href="#contour" transform="translate(854 323) rotate(-12) scale(1.27)"/>
+                        <use href="#contour" transform="translate(170 245) rotate(-16) scale(1.46)"/><use href="#contour" transform="translate(854 323) rotate(-12) scale(1.46)"/>
+                    </g>
+                    <use href="#road" stroke="#102e50" stroke-width="15"/>
+                    <use href="#road" stroke="#5ddcff" stroke-width="2.5" stroke-dasharray="6 8"/>
+                </svg>
+                <button class="stop" style="--y: 350px" aria-controls="stage-0" aria-expanded="true">
+                    <span class="year">2020</span>
+                    <strong>O começo na Etec</strong>
+                    <span>Desenvolvimento de Sistemas</span>
+                    <span class="pin" aria-hidden="true">1</span>
+                </button>
+                <article id="stage-0" class="stage">
+                    <div>
+                        <h3>Aprender a ouvir e representar</h3>
+                        <p>No segundo semestre de 2020, entrei na Etec Irmã Agostina. Voltei a ser representante de turma, como já tinha sido na E. E. Giulio David Leone. Até o fim do curso técnico, ajudei a levar as dúvidas dos colegas aos professores e a trazer as respostas de volta.</p>
+                    </div>
+                </article>
+                <button class="stop" style="--y: 270px" aria-controls="stage-1" aria-expanded="false">
+                    <span class="year">2020 – 2022</span>
+                    <strong>Meu primeiro projeto</strong>
+                    <span>Cabeleireiro Soluções</span>
+                    <span class="pin" aria-hidden="true">2</span>
+                </button>
+                <article id="stage-1" class="stage">
+                    <div>
+                        <h3>Do TCC ao mercado de trabalho</h3>
+                        <p>Meu primeiro projeto começou como trabalho de conclusão do curso técnico. Desenvolvi uma plataforma em que o cliente conhece o salão e agenda um horário. Do outro lado, a equipe vê quem vai atender e qual serviço preparar. O projeto chegou ao mercado e sigo participando dele.</p>
+                        <a href="cabeleireiro-solucoes-web.html">Conhecer o projeto →</a>
+                    </div>
+                    <img src="imagens/cabeleileiro_solucoes_web.png" alt="Cabeleireiro Soluções, plataforma de agendamento para salões">
+                </article>
+                <button class="stop" style="--y: 318px" aria-controls="stage-2" aria-expanded="false">
+                    <span class="year">2022 – 2024</span>
+                    <strong>Faculdade e monitoria</strong>
+                    <span>Fatec Zona Sul</span>
+                    <span class="pin" aria-hidden="true">3</span>
+                </button>
+                <article id="stage-2" class="stage">
+                    <div>
+                        <h3>Aprender também ensinando</h3>
+                        <p>Em 2022, voltei à E. E. Giulio David Leone como voluntário para auxiliar a equipe pedagógica e a gestão. Na Fatec Zona Sul, ajudei alunos de outro curso a desenvolver projetos em Java para desktop e web. Em 2024, concluí a graduação em Desenvolvimento de Software Multiplataforma.</p>
+                    </div>
+                </article>
+                <button class="stop" style="--y: 196px" aria-controls="stage-3" aria-expanded="false">
+                    <span class="year">2023 – Hoje</span>
+                    <strong>Atuação profissional e IA</strong>
+                    <span>Serviços e Sennas Evolution</span>
+                    <span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 22V3m0 1c5-5 9 5 15 0v10c-6 5-10-5-15 0"/></svg></span>
+                </button>
+                <article id="stage-3" class="stage">
+                    <div>
+                        <h3>Do estágio à prestação de serviços</h3>
+                        <p>Em 2023, comecei um estágio em desenvolvimento de sistemas. Hoje, presto serviços como desenvolvedor full stack PJ. Crio painéis para equipes de atendimento, automatizo tarefas e conecto sistemas a outras plataformas.</p>
+                        <p>Nessa trajetória também surgiu o <strong>Sennas Evolution</strong>. Desenvolvi o <a href="automotive.html">Automotive</a> para acompanhar os serviços de uma oficina, o <a href="flow.html">Flow</a> para organizar compromissos e pagamentos e o <a href="academy.html">Academy</a> para gerenciar turmas e matrículas.</p>
+                        <p>No dia a dia realizo a integração de recursos de IA às aplicações que desenvolvo para automatizar etapas repetitivas dos fluxos de trabalho das equipes.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="contact-footer inner-footer">
+        <div>
+            <span>© Ayrton Bastos</span>
+            <a class="btn primary" href="index.html#contato">
+                <svg aria-hidden="true"><use href="#send"/></svg>
+                Entrar em contato
+            </a>
+            <a href="#inicio">Voltar ao topo
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></svg>
+            </a>
+        </div>
+    </footer>
+    <script>
+        const route = document.querySelector('.route');
+        const stops = route.querySelectorAll('.stop');
+        function selectStage(active) {
+            for (const stop of stops) {
+                const selected = stop === active;
+                stop.setAttribute('aria-expanded', selected);
+                document.getElementById(stop.getAttribute('aria-controls')).hidden = !selected;
+            }
+        }
+        for (const stop of stops) {
+            stop.addEventListener('click', () => {
+                selectStage(stop);
+                if (stop.getBoundingClientRect().top < 0) stop.scrollIntoView({ block: 'start' });
+            });
+        }
+        selectStage(stops[0]);
+    </script>
+</body>
+</html>
