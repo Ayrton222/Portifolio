@@ -1,4 +1,4 @@
-.catalog-hero {
+﻿.catalog-hero {
     background: linear-gradient(100deg, #051126ee, #03112866),
         #061329 url("../imagens/section-about-me2.png") center / cover;
 }
@@ -84,13 +84,13 @@
     font-weight: 600;
 }
 
-.catalog h2 {
-    display: block;
-    font-size: clamp(1.15rem, 1.4vw, 1.45rem);
-    letter-spacing: -.025em;
+#lista-projetos {
+    display: grid;
+    gap: clamp(2rem, 3vw, 3rem);
 }
 
-.catalog h2::after { content: none; }
+.project-group { min-width: 0; }
+.project-group h2 { margin-bottom: 1rem; }
 
 .empty-search {
     padding: 2rem 1rem;
@@ -104,16 +104,4 @@
 @media (max-width: 700px) {
     .catalog-wrap { width: min(90%, 520px); }
     .catalog-tools input::placeholder { font-size: .85rem; }
-}
-
-@media (min-width: 1021px) {
-    .catalog .project-list {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (min-width: 1340px) {
-    .catalog .project-list {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
 }
