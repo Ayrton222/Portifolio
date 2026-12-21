@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabeleireiro Soluções Web | Ayrton Bastos</title>
+    <link rel="shortcut icon" href="imagens/icon_site.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel='stylesheet' href='css/projeto.css'>
+    <script src="js/menu.js" defer></script>
+</head>
+<body id="inicio">
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="send" viewBox="0 0 24 24"><path d="M22 2 2 11l8 3 3 8 9-20Zm0 0L10 14"/></symbol>
+    </svg>
+
+    <header>
+        <nav class="barra-menu" aria-label="Principal">
+            <a class="marca" href="index.html">
+                <img src="imagens/logo.png" alt="Ayrton Bastos — Desenvolvedor de Sistemas">
+            </a>
+            <button class="menu-toggle" type="button" hidden aria-label="Menu principal"
+                    aria-expanded="false" aria-controls="menu-links">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M3 5h18M3 12h18M3 19h18"/>
+                    <path d="M5 5l14 14M19 5 5 19"/>
+                </svg>
+            </button>
+            <div class="barra-navegacao" id="menu-links">
+                <a href="index.html">
+                    Home
+                </a>
+                <a href="https://www.linkedin.com/in/ayrton-senna-cabani-bastos-520375231/details/experience/">
+                    Experiências Profissionais
+                </a>
+                <a href="projetos.html" aria-current="location">
+                    Portfólio
+                </a>
+                <a href="index.html#contato">
+                    Contato
+                </a>
+            </div>
+            <a class="btn primary" href="index.html#contato">
+                <svg aria-hidden="true"><use href="#send"/></svg> Fale Comigo
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="project-hero" aria-labelledby="project-name">
+            <div class="project-wrap">
+                <div>
+                    <a class="back-link" href="projetos.html">
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg>
+                        Voltar aos projetos
+                    </a>
+                    <p class="intro project-version">Versão web</p>
+                    <h1 id="project-name">Cabeleireiro <span>Soluções</span></h1>
+                    <p>O Cabeleireiro Soluções foi o primeiro projeto que desenvolvi. Começou como meu TCC no curso técnico e chegou ao mercado de trabalho como uma plataforma de agendamento para salões de beleza e barbearias.</p>
+                    <a class="btn primary" href="#exemplo">Simular um agendamento
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>
+                    </a>
+                </div>
+                <div class="demo">
+                    <video controls controlslist="nodownload" muted playsinline preload="metadata" aria-label="Agendamento no Cabeleireiro Soluções Web"
+                           poster="imagens/cabeleileiro_solucoes_web.png" src="video/Cabeleireiro-Solucoes-Demonstracao-web.mp4">
+                    </video>
+                    <div class="video-controls" hidden>
+                        <button type="button" aria-label="Reproduzir">
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8Z"/></svg>
+                        </button>
+                        <input type="range" min="0" max="0" value="0" step="0.1" aria-label="Posição do vídeo">
+                        <span>0:00</span>
+                        <button type="button" aria-label="Tela cheia" hidden>
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="project-wrap project-story" aria-labelledby="story-title">
+            <h2 id="story-title">Do TCC ao mercado de trabalho</h2>
+            <div>
+                <p>No meu trabalho de conclusão de curso, desenvolvi uma solução para os dois lados do balcão. Quem procura um salão quer conhecer o trabalho antes de reservar. Quem atende precisa saber como preparar a próxima visita.</p>
+                <p>Reuni fotos, depoimentos, serviços e pacotes na página de cada salão. O cliente pode conferir se o penteado inclui maquiagem, por exemplo, e marcar a visita ali mesmo. Para a equipe, cada pedido entra na agenda com o serviço e o profissional escolhido.</p>
+                <a href="cabeleireiro-solucoes.html">Conheça também o app de atendimento
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+                </a>
+            </div>
+        </section>
+
+        <section class="project-wrap workflow" aria-labelledby="workflow-title">
+            <h2 id="workflow-title">Da escolha do salão ao horário marcado</h2>
+            <ol>
+                <li>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="2"/><path d="m3 18 5-5 3 3 5-6 5 6"/></svg>
+                    <h3>Galeria do salão</h3>
+                    <p>Veja fotos dos trabalhos, leia depoimentos e confira o endereço, os horários de funcionamento e as formas de contato.</p>
+                </li>
+                <li>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="m8 8 12 12M8 16 20 4"/></svg>
+                    <h3>Serviços e pacotes</h3>
+                    <p>Compare serviços avulsos e pacotes promocionais para escolher entre um corte, um penteado ou uma combinação de serviços.</p>
+                </li>
+                <li>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></svg>
+                    <h3>Agendamento online</h3>
+                    <p>Escolha o dia e a hora, informe seu nome e indique o profissional e o serviço desejado.</p>
+                </li>
+                <li>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6h1m-1 6h1m-1 6h1"/></svg>
+                    <h3>Agenda da equipe</h3>
+                    <p>Na lista de agendamentos, a equipe consulta quem será atendido, por qual profissional e o que precisa preparar para a visita.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="project-wrap example" id="exemplo" aria-labelledby="example-title">
+            <div>
+                <p class="intro">Exemplo interativo</p>
+                <h2 id="example-title">Um horário para a Ana</h2>
+                <p>Ana quer cortar o cabelo com Bia Costa em 15 de janeiro. Na demonstração, ela escolhe 14h30. Experimente mudar o horário e veja como o pedido aparece na agenda do salão.</p>
+            </div>
+            <div class="estimate booking">
+                <h3>Agendamento de Ana</h3>
+                <dl>
+                    <div><dt>Serviço</dt><dd>Corte de cabelo</dd></div>
+                    <div><dt>Profissional</dt><dd>Bia Costa</dd></div>
+                    <div><dt>Data</dt><dd>15 de janeiro</dd></div>
+                    <div><dt><label for="hour">Horário</label></dt><dd>
+                        <select id="hour">
+                            <option>14h00</option>
+                            <option selected>14h30</option>
+                            <option>15h00</option>
+                        </select>
+                    </dd></div>
+                </dl>
+                <p role="status"></p>
+                <button class="btn primary" type="button">Simular agendamento</button>
+            </div>
+        </section>
+    </main>
+    <script src="js/project-video.js"></script>
+    <script>
+        const hour = document.querySelector('#hour');
+        const booking = document.querySelector('.booking');
+        const action = booking.querySelector('button');
+        action.addEventListener('click', () => {
+            const booked = !hour.disabled;
+            hour.disabled = booked;
+            booking.querySelector('h3').textContent = booked ? 'Agenda do salão' : 'Agendamento de Ana';
+            booking.querySelector('[role="status"]').textContent = booked ? hour.value + ' · Ana com Bia Costa' : '';
+            action.textContent = booked ? 'Escolher outro horário' : 'Simular agendamento';
+            if (!booked) hour.focus();
+        });
+    </script>
+</body>
+</html>

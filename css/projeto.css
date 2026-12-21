@@ -309,3 +309,51 @@ header, .project-hero {
     border-radius: 0 14px 14px 14px;
     line-height: 1.5;
 }
+
+.project-hero .project-version {
+    margin-bottom: .6rem;
+    color: #58d7ff;
+    font-size: .9rem;
+}
+
+.project-story {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+    margin-top: 2rem;
+    padding: clamp(1.25rem, 3vw, 3rem);
+    border-radius: 18px;
+    background: white;
+    border: 1px solid #d8e7fb;
+}
+
+.project-story p {
+    color: #394d68;
+    margin-bottom: .8rem;
+}
+
+.project-story a {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    color: #004acc;
+    font-weight: 600;
+}
+
+.project-story a:hover { text-decoration: underline; }
+.project-story svg { flex: none; }
+
+.booking dl div { align-items: center; }
+.booking select {
+    font: inherit;
+    padding: .55rem;
+    border-radius: 8px;
+    color: #081731;
+    background: white;
+}
+
+.booking select:disabled { opacity: 1; }
+
+@media (max-width: 850px) {
+    .project-story { grid-template-columns: 1fr; gap: 1rem; }
+}
