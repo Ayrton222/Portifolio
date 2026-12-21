@@ -426,19 +426,85 @@ h1 {
     .skills li { gap: .5em; }
 }
 
+.menu-toggle { display: none; }
+
 @media (max-width: 1020px) {
-    .barra-menu { flex-wrap: wrap; justify-content: space-between; gap: 0; padding-block: 8px; }
-    .barra-navegacao { order: 1; flex-basis: 100%; margin: auto; }
+    .barra-menu {
+        position: relative;
+        flex-wrap: wrap;
+        gap: .6rem;
+        padding-block: 8px;
+    }
+
+    .barra-menu .btn { margin-left: auto; }
+    .marca { flex-shrink: 1; min-width: 0; }
+    .barra-navegacao { order: 2; flex-basis: 100%; margin: auto; flex-direction: column; }
+
+    .menu-toggle:not([hidden]) {
+        display: grid;
+        place-items: center;
+        order: 1;
+        width: 44px;
+        height: 44px;
+        background: #0b203e;
+        border: 1px solid #396088;
+        border-radius: 11px;
+        color: white;
+        font-size: 1.15rem;
+        cursor: pointer;
+    }
+
+    .menu-toggle:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 2px;
+    }
+
+    .menu-toggle[aria-expanded="true"] {
+        color: var(--accent);
+        border-color: currentColor;
+    }
+
+    .menu-toggle[aria-expanded="false"] path:last-child,
+    .menu-toggle[aria-expanded="true"] path:first-child,
+    .menu-toggle:not([hidden])[aria-expanded="false"] + .barra-navegacao {
+        display: none;
+    }
+
+    .menu-toggle:not([hidden]) + .barra-navegacao {
+        position: absolute;
+        z-index: 10;
+        top: 100%;
+        right: 0;
+        width: min(100%, 340px);
+        padding: .5rem;
+        border: 1px solid #28527c;
+        border-radius: 14px;
+        background: #091a33;
+        box-shadow: 0 16px 32px #0005;
+    }
+
+    .barra-navegacao a {
+        width: 100%;
+        padding: .9rem 1rem;
+        border-radius: 9px;
+    }
+
+    .barra-navegacao a[aria-current]::after { display: none; }
+    .barra-navegacao a[aria-current], .barra-navegacao a:hover {
+        background: #10305a;
+        color: #50ceff;
+    }
+
     .content-about-me { grid-template-columns: 55fr 45fr; gap: 24px 0; }
     .description-me { padding-top: 0; }
     .skills { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 760px) {
-    .barra-menu { width: 92%; }
-    .marca { width: min(52%, 260px); }
+    .barra-menu { width: 92%; gap: .35rem; min-height: 64px; }
+    .marca { width: min(260px, 100% - 184px); }
     .barra-menu .btn { font-size: .875rem; padding: .65em .75em; gap: .4em; }
-    .barra-navegacao { font-size: clamp(.875rem, 2.5vw, 1rem); }
+
     .content-about-me { width: min(90%, 520px); grid-template-columns: 100%; padding-top: 2rem; }
     .image-about-me { width: min(100%, 340px); margin: auto; }
     h1 { font-size: clamp(2.3rem, 11vw, 3.5rem); }
@@ -447,10 +513,9 @@ h1 {
     .buttons-actions .btn { flex: 1; padding-inline: .5em; font-size: .9rem; gap: .4em; }
 }
 
-@media (max-width: 480px) {
-    .barra-navegacao { display: grid; grid-template-columns: auto auto; justify-content: space-around; text-align: center; }
-    .barra-navegacao a { padding-block: 9px; }
-    .barra-navegacao a[aria-current]::after { inset-inline: 20%; }
+@media (max-width: 380px) {
+    .barra-menu .btn svg { display: none; }
+    .marca { width: calc(100% - 160px); }
 }
 
 /* Contato */

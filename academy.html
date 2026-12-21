@@ -10,6 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel='stylesheet' href='css/projeto.css'>
+    <script src="js/menu.js" defer></script>
 </head>
 <body id="inicio">
     <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -21,7 +22,14 @@
             <a class="marca" href="index.html">
                 <img src="imagens/logo.png" alt="Ayrton Bastos — Desenvolvedor de Sistemas">
             </a>
-            <div class="barra-navegacao">
+            <button class="menu-toggle" type="button" hidden aria-label="Menu principal"
+                    aria-expanded="false" aria-controls="menu-links">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M3 5h18M3 12h18M3 19h18"/>
+                    <path d="M5 5l14 14M19 5 5 19"/>
+                </svg>
+            </button>
+            <div class="barra-navegacao" id="menu-links">
                 <a href="index.html">
                     Home
                 </a>
